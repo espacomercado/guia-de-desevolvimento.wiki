@@ -3,3 +3,4 @@
 ***
 
 1. [Crie uma nova branch](https://github.com/espacomercado/guia-de-desevolvimento/wiki/Crie-uma-nova-branch)
+2. [Implemente suas mudanças](https://github.com/espacomercado/guia-de-desevolvimento/wiki/Implemente-suas-mudan%C3%A7as)
