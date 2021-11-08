@@ -5,9 +5,8 @@ Aqui teremos basicamente um guia de desenvolvimento e boas práticas que devem s
 Siga sempre os passos abaixo:
 
 1. [Crie uma nova branch](https://github.com/espacomercado/guia-de-desevolvimento/wiki/Crie-uma-nova-branch)
+2. [Implemente suas mudanças](https://github.com/espacomercado/guia-de-desevolvimento/wiki/Implemente-suas-mudan%C3%A7as)
 
-
-2. Implemente suas mudanças
 3. Faça um push do seu branch para o repositório remoto
 4. Submeta um Pull Request (no caso do GitHub, na página do repositório ou utilizando a aplicação desktop)
 5. Aguarde a revisão do mesmo por outros desenvolvedores da sua equipe
