@@ -1,4 +1,3 @@
-## 1. Crie uma nova branch
 Sincronize o seu repositório com o repositório remoto
 
 `$ git fetch`
