@@ -1,12 +1,13 @@
 Sincronize o seu repositório com o repositório remoto
 
 ```bash
-$ git fetch
+$ git pull
 ```
 
 Verifique se a branch que você quer criar já existe no repositório
 ```bash
-git branch -a
+git branch -a 
+(para sair aperte "q")
 ```
 Caso a branch não exista, você pode cria-la localmente e começar a trabalhar nela, para isso seguimos o padrão do gitflow, caso ainda não conheça, você pode ver [aqui](https://danielkummer.github.io/git-flow-cheatsheet/index.pt_BR.html).
 
